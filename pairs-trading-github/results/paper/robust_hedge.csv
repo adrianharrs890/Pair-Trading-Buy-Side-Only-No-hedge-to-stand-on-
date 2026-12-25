@@ -1,0 +1,4 @@
+"hedge","trades","ann_return","ann_vol","sharpe","max_dd","sharpe_vs_spy"
+"OLS, expanding (baseline)",69,20.95,22.79,0.92,-17.43,0.35
+"Beta = 1",62,12.69,21.42,0.59,-15.59,-0.05
+"OLS, rolling 126 days",51,13.24,24.08,0.55,-20.23,-0.06

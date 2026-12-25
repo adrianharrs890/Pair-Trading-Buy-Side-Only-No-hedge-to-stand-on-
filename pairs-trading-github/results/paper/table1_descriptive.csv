@@ -1,0 +1,6 @@
+"Statistic","Mean","Std. dev.","Min","Median","Max"
+"Stocks per day",338.15,4.682,332,338,344
+"Pairs per formation window",871.619,250.522,473,916,1649
+"Daily log return (%)",0.01,3.442,-130.592,0.019,125.672
+"Daily dollar volume ($m)",1048.827,3323.341,0.012,296.905,124261.528
+"Pair correlation (formation)",0.119,0.464,-0.959,0.151,1

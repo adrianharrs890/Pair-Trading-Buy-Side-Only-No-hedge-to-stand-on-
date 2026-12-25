@@ -1,0 +1,9 @@
+"test","long_only","long_short"
+"p_vs_random_pairs",0.1194,0.9502
+"p_vs_shuffled_entries",0.6965,0.9403
+"bootstrap_p_no_excess_return",0.3134,0.9023
+"reality_check_p",0.7057,0.7288
+"spa_p",0.7588,0.5951
+"settings_tried",36,36
+"block_length",2.8374,1.3532
+"breakeven_cost_bps",260.9873,-149.4998

@@ -1,0 +1,4 @@
+"horizon_days","in_sample_r2_pct","oos_r2_pct","dm_stat","cw_stat","direction_right_pct","beat_spy_pct","oos_days","independent_windows"
+5,0.19,-0.56,-1.64,-0.39,49.8,49.2,245,49
+10,0.4,-0.67,-0.65,0.53,48.5,49.2,240,24
+20,0.48,-1.57,-1.4,-0.05,46.9,50.4,230,11.5

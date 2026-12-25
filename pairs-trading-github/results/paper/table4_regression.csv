@@ -1,0 +1,8 @@
+"Metric","Historical rule","Rule + regression","Difference"
+"Out-of-sample R2 (%)","---","-1.57",""
+"Clark-West statistic","---","-0.05",""
+"Diebold-Mariano statistic","---","-1.40",""
+"Net Sharpe ratio","1.53","1.59","0.05 [-1.01, 1.11]"
+"Net annualized return (%)","36.35","35.16","-1.19 [-25.70, 23.51]"
+"Trades","57","38",""
+"Days","248","248",""

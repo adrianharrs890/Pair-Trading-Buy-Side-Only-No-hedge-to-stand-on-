@@ -1,0 +1,11 @@
+"Stocks","Measure","Signal","Matched stocks"
+"Cheap","5-day return",-0.37,-0.31
+"Cheap","21-day return",-0.58,-0.46
+"Cheap","60-day return",-0.4,-0.38
+"Cheap","Volatility",-0.12,-0.16
+"Cheap","Dollar volume",0.27,0.19
+"Expensive","5-day return",0.46,0.39
+"Expensive","21-day return",0.65,0.54
+"Expensive","60-day return",0.57,0.47
+"Expensive","Volatility",0.09,0.03
+"Expensive","Dollar volume",0.13,0.07

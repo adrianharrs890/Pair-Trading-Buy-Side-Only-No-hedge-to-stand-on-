@@ -1,0 +1,6 @@
+"period","days","ann_return","ann_vol","sharpe","max_dd","sharpe_vs_spy"
+"First half",220,17.43,22.89,0.76,-17.43,-0.11
+"Second half",220,24.47,22.73,1.08,-9.63,0.95
+"High VIX (above median)",220,-30.98,22.98,-1.35,-25.58,-0.81
+"Low VIX",220,72.88,22.16,3.29,-16.15,1.32
+"Holdout (last 126 days)",126,18.41,19.96,0.92,-9.38,1.15

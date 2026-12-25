@@ -1,0 +1,13 @@
+"group","trades","ann_return","ann_vol","sharpe","max_dd","sharpe_vs_spy"
+"Cross sector",18,-6.25,24,-0.26,-28.41,-0.63
+"Unknown sector",48,24.62,23.27,1.06,-17.43,0.53
+"Within sector",3,,,,,
+"Consumer Discretionary",5,-8.07,18.94,-0.43,-25.2,-0.48
+"Finance",6,4.97,33.85,0.15,-30.19,-0.01
+"Health Care",5,18.9,33.5,0.56,-23.12,0.35
+"Industrials",2,,,,,
+"Miscellaneous",2,,,,,
+"Missing Name",35,26.7,23.69,1.13,-17.43,0.62
+"Real Estate",2,,,,,
+"Technology",10,7.47,28.18,0.27,-19.4,0.18
+"Telecommunications",2,,,,,

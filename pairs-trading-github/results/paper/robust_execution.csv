@@ -1,0 +1,4 @@
+"execution","trades","ann_return","ann_vol","sharpe","max_dd","sharpe_vs_spy"
+"Next close (baseline)",69,20.95,22.79,0.92,-17.43,0.35
+"Next open",69,23.13,22.59,1.02,-17.43,0.47
+"Next close + 1 day",69,21.28,23.17,0.92,-17.43,0.34
